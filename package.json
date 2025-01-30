@@ -16,7 +16,8 @@
     "lint": "eslint \"client/src/**/*.{ts,tsx}\"",
     "lint:fix": "eslint \"client/src/**/*.{ts,tsx}\" --fix",
     "type-check": "tsc --noEmit",
-    "sexy": "bun run format && bun run lint:fix && bun run type-check"
+    "sexy": "bun run format && bun run lint:fix && bun run type-check",
+    "preinstall": "node preinstall.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.33.1",
